@@ -6,7 +6,7 @@
     "gwei": "yarn hardhat run scripts/gwei.ts",
     "request": "yarn hardhat run scripts/request.ts",
     "deploy:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/deployBeaconToBase.ts",
-	"script:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/BeaconVerify.ts",
+	"script:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/uploadRand.ts",
     "deploy:local": "yarn hardhat --network localhost run scripts/test.ts",
     "format:check": "yarn prettier --check .",
     "format": "yarn prettier --write .",
