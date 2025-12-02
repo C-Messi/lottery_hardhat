@@ -8,11 +8,11 @@ async function main() {
 	console.log("User: ", signer.address);
 
 	const drandGenerator = IPoqDrandGeneratorV2__factory.connect(
-		"0xF993f73EC831CCB9C11eAd8142DFA26616Ad6Aa2",
+		"0x794D041284d01F6F9f47E10f987cB2E93141Ea20",
 		signer
 	);
 
-	let deadline = 1763972280;
+	let deadline = 1764602760;
 	let delta = deadline - 1727521075;
 	let _round = Math.trunc(delta / 3) + ((delta % 3) > 0 ? 1 : 0);
 
