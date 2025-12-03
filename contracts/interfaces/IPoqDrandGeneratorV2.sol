@@ -2,14 +2,18 @@
 pragma solidity ^0.8.4;
 
 interface IPoqDrandGeneratorV2 {
-	/**
-     * @notice Set the address for the drandBeacon
-     * @param _drandBeacon: address of the  drandBeacon
+    /**
+     * Requests randomness from a user-provided seed
      */
-    function setDrandBeaconAddress(address _drandBeacon) external;
+    function getRandomNumber(uint256 _endTime) external;
 
     /**
-     * @notice upload randomness
+     * View latest lotteryId numbers
      */
-    function fulfillRandomness(uint256 round, uint256[2] memory signature) external;
+    function viewLatestLotteryId() external view returns (uint256);
+
+    /**
+     * Views random result
+     */
+    function viewRandomResult() external view returns (uint32);
 }

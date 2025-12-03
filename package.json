@@ -5,9 +5,12 @@
   "scripts": {
     "gwei": "yarn hardhat run scripts/gwei.ts",
     "request": "yarn hardhat run scripts/request.ts",
-    "deploy:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/deployBeaconToBase.ts",
+    "deploy:bnb": "yarn hardhat --config hardhat.config.bnb.ts --network bnbTestnet run scripts/deployBeaconToBnb.ts",
+	"deploy:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/deployBeaconToBase.ts",
 	"deploy:monad": "yarn hardhat --config hardhat.config.monad.ts --network monadTestnet run scripts/deployBeaconToMonad.ts",
+	"deploy:popchain": "yarn hardhat --config hardhat.config.popchain.ts --network popchain run scripts/deployAllToPopChain.ts",
 	"script:base": "yarn hardhat --config hardhat.config.base.ts --network baseSepolia run scripts/uploadRand.ts",
+	"script:popchain": "yarn hardhat --config hardhat.config.popchain.ts --network popchain run scripts/BeaconVerify.ts",
 	"script:monad": "yarn hardhat --config hardhat.config.monad.ts --network monadTestnet run scripts/uploadRand.ts",
 	"script:changeBeacon": "yarn hardhat --config hardhat.config.monad.ts --network monadTestnet run scripts/changeBeacon.ts",
     "deploy:local": "yarn hardhat --network localhost run scripts/test.ts",
